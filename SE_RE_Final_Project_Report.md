@@ -2,8 +2,12 @@
 ## Final Project Report: Architecture Analysis & Systematic Re-Engineering of an Agile Issue Tracker (Jira Clone)
 
 **Institution:** National University of Computer and Emerging Sciences (FAST-NUCES), Lahore  
-**Course:** Software Evolution & Re-Engineering (SE & RE) — Fall 2026  
+**Course:** Software Evolution & Re-Engineering (SE & RE) — Fall 2026 (Section BCS-7A)  
 **Instructor:** Muhammad Wahaj Asif  
+**Group Members:**  
+1. **Danyal Ahmed** (Lead)  
+2. **Ahmed Saleem**  
+3. **Uzair Mujtaba (zr-mujtaba)**  
 **Repository URL:** [https://github.com/Danyal-Nadeem/Jira-evolution-reengineering](https://github.com/Danyal-Nadeem/Jira-evolution-reengineering)  
 **Original Base:** Open-source Jira Clone (`SOMONSOUM/jira-clone-expressjs-reactjs`)  
 
@@ -345,12 +349,9 @@ To demonstrate structured collaboration, the project responsibilities were distr
 
 | Group Member | Primary Roles & Deliverables | Specific Tasks Contributed |
 | :--- | :--- | :--- |
-| **Danyal Ahmed (Lead)** | System Architecture & Re-Engineering Execution | Architectural analysis, Repository Pattern design, Service Layer refactoring, Git remote management, and Build pipeline verification. |
-| **Group Member 2** | Code Smell Identification & Defect Cataloging | Static code analysis, identifying SOLID violations (SRP, OCP, DIP), compiling line-number evidence, and Before/After metric calculation. |
-| **Group Member 3** | Pattern Implementation & Event Decoupling | Observer Pattern implementation (`AppEventEmitter`, `issueEvents.ts`), `ProjectHistoryService` listener registration, and State strategy setup. |
-| **Group Member 4** | Verification, Quality Evaluation & Documentation | Quality attribute mapping (ISO 25010), comprehensive final report compilation, UML diagram preparation, and presentation slide deck creation. |
-
-*(Note: You can update the names and roll numbers in the table above to match your actual group roster before submitting).*
+| **Danyal Ahmed (Lead)** | System Architecture & Re-Engineering Execution | Architectural style identification, Repository Pattern implementation (`IssueRepository`, `ProjectRepository`), Service Layer refactoring (`issueService.ts`, `projectService.ts`), Git management, and Build pipeline verification. |
+| **Ahmed Saleem** | Code Smell Identification & Defect Cataloging | Static code analysis, identifying SOLID violations (God Controller in `issues.ts`, SRP & OCP violations, DRY dictionary duplication), compiling line-number evidence, and Before/After metric calculation. |
+| **Uzair Mujtaba (zr-mujtaba)** | Observer Pattern & Quality Evaluation | Implementation of GoF Observer Pattern via `AppEventEmitter` & `issueEvents.ts`, asynchronous decoupling of `ProjectHistoryService`, `IssueStatusStrategy` implementation, and ISO/IEC 25010 Quality Evaluation. |
 
 ---
 

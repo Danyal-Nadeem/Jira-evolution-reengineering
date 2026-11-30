@@ -1,9 +1,12 @@
 # Presentation Deck: Software Evolution & Re-Engineering (SE & RE)
 ## System Modernization & Design Pattern Refactoring of Jira Clone
 
-**Course:** Software Evolution & Re-Engineering (Fall 2026)  
+**Course:** Software Evolution & Re-Engineering (Fall 2026) — Section BCS-7A  
 **Instructor:** Muhammad Wahaj Asif | FAST-NUCES Lahore  
-**Team Members:** Danyal Ahmed & Team  
+**Team Members:**  
+1. **Danyal Ahmed** (Lead)  
+2. **Ahmed Saleem**  
+3. **Uzair Mujtaba (zr-mujtaba)**  
 **Live Repository:** [GitHub Repository](https://github.com/Danyal-Nadeem/Jira-evolution-reengineering)  
 
 ---
@@ -11,10 +14,26 @@
 ### Slide 1: Title Slide
 * **Title:** Software Evolution & Re-Engineering of an Agile Issue Management Platform (Jira Clone)
 * **Subtitle:** Eliminating Architectural Smells via 3-Tier Layered Architecture, Observer Pattern & Repository Pattern
-* **Presenter:** Danyal Ahmed & Group
+* **Presenters:** Danyal Ahmed, Ahmed Saleem, Uzair Mujtaba
 * **Course:** SE & RE — Fall 2026, FAST NU Lahore
 * **Speaker Notes:** 
-  > "Good morning respected instructor and fellow students. Today, our team is presenting the comprehensive evolution and re-engineering of a full-stack Agile project management platform inspired by Jira."
+  > "Good morning respected Sir Wahaj and fellow students. Today, our team is presenting the systematic reverse-engineering, defect identification, and forward re-engineering of a full-stack Agile project management platform inspired by Jira."
+
+---
+
+### Slide 2: Team Members & Individual Module Distribution
+*(As required by evaluation guidelines: clearly defining who worked on which module at the start)*
+* **Danyal Ahmed (Lead):**
+  * *Module:* Architecture & Layering (`controllers/`, `services/`, `repositories/`)
+  * Implemented 3-Tier Layered Architecture and GoF Repository Pattern (`issueRepository.ts`, `projectRepository.ts`).
+* **Ahmed Saleem:**
+  * *Module:* Defect Cataloging & Code Smells Analysis
+  * Identified God Controller smell in `issues.ts` (424 LOC), SOLID SRP/OCP violations, and triple dictionary duplication.
+* **Uzair Mujtaba (zr-mujtaba):**
+  * *Module:* Event-Driven Observer Pattern & Quality Evaluation
+  * Decoupled audit history logging into `AppEventEmitter` (`issueEvents.ts`), implemented `IssueStatusStrategy`, and evaluated ISO 25010 metrics.
+* **Speaker Notes:**
+  > "Before diving into the system, here is our individual module distribution: Danyal owned the architectural restructuring and repository layer; Ahmed was responsible for static analysis and defect cataloging; and Uzair implemented the event-driven Observer pattern and quality attribute validation."
 
 ---
 
