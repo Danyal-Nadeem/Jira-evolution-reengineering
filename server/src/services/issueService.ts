@@ -182,7 +182,7 @@ export class IssueService {
     }
 
     const filteredProjects = organization.projects.filter((project: any) =>
-      project.members.some((memberId: any) => memberId.toString() === userId)
+      project.members.some((member: any) => member._id.toString() === userId)
     );
 
     let allIssues: any[] = [];
